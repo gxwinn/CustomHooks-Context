@@ -1,0 +1,36 @@
+.users-page {
+    padding: 20px;
+    font-family: sans-serif;
+}
+
+.users-page__title {
+    font-size: 24px;
+    margin-bottom: 15px;
+}
+
+.users-page__input {
+    width: 100%;
+    max-width: 400px;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: 1px solid black;
+    font-size: 16px;
+}
+
+.users-page__list {
+    display: flex;
+    flex-direction: column;
+}
+
+.users-page__empty {
+    font-size: 18px;
+}
+
+.loading {
+    font-size: 18px;
+}
+
+.error {
+    color: red;
+    font-size: 18px;
+}
